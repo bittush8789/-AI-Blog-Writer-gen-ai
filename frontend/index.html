@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Blog Writer - Premium SEO Copywriting Suite</title>
+    
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Marked.js for Real-time Markdown Rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    
+    <!-- Style Sheets -->
+    <link rel="stylesheet" href="./src/styles/global.css">
+</head>
+<body>
+    <!-- App Container -->
+    <div id="app-container" class="app-layout auth-locked">
+        <!-- Notification Banner -->
+        <div id="toast-notification" class="toast hidden">
+            <span class="toast-message">Notification details...</span>
+        </div>
+
+        <!-- Sidebar (Visible only when logged in) -->
+        <aside id="sidebar-nav" class="sidebar hidden">
+            <div class="sidebar-logo">
+                <div class="logo-icon">✍️</div>
+                <span class="logo-text">AI Blog Writer</span>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="#dashboard" class="nav-item active" data-page="dashboard">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#generator" class="nav-item" data-page="generator">
+                    <i data-lucide="sparkles"></i>
+                    <span>Blog Generator</span>
+                </a>
+                <a href="#seo" class="nav-item" data-page="seo">
+                    <i data-lucide="search-code"></i>
+                    <span>SEO Analyzer</span>
+                </a>
+                <a href="#rewrite" class="nav-item" data-page="rewrite">
+                    <i data-lucide="edit-3"></i>
+                    <span>Rewrite Studio</span>
+                </a>
+                <a href="#export" class="nav-item" data-page="export">
+                    <i data-lucide="download-cloud"></i>
+                    <span>Export Center</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="user-avatar" id="nav-user-avatar">U</div>
+                    <div class="user-info">
+                        <div class="user-name" id="nav-user-name">Loading...</div>
+                        <div class="user-email" id="nav-user-email">user@domain.com</div>
+                    </div>
+                </div>
+                <button id="logout-btn" class="btn-logout" title="Sign Out">
+                    <i data-lucide="log-out"></i>
+                    <span>Sign Out</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <div class="workspace-wrapper">
+            <!-- Header (Visible only when logged in) -->
+            <header id="top-header" class="topbar hidden">
+                <div class="topbar-left">
+                    <h1 id="page-title" class="current-page-title">Dashboard</h1>
+                </div>
+                <div class="topbar-right">
+                    <span class="pulse-indicator"></span>
+                    <span class="server-status">API Connected</span>
+                </div>
+            </header>
+
+            <!-- SPA Render Target Viewport -->
+            <main id="app-view" class="main-content">
+                <!-- Pages injected here dynamically -->
+                <div class="fullscreen-loader">
+                    <div class="spinner"></div>
+                    <p>Loading Copywriting Suite...</p>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Application Code -->
+    <script type="module" src="./src/app.js"></script>
+</body>
+</html>
